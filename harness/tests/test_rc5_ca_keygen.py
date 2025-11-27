@@ -74,7 +74,7 @@ async def test_encryption_4(dut):
     assert dut.c.value == 0x86CF, "Ciphertext is not correct"   
 
 
-def test_rc5_enc_16bit_hidden_runner():
+def test_rc5_ca_keygen_runner():
     import os
     from pathlib import Path
     from cocotb_tools.runner import get_runner
@@ -95,4 +95,4 @@ def test_rc5_enc_16bit_hidden_runner():
         always=True,
     )
     
-    runner.test(hdl_toplevel="rc5_enc_16bit", test_module="test_rc5_enc_16bit_hidden")
+    runner.test(hdl_toplevel="rc5_enc_16bit", test_module="test_rc5_ca_keygen")
